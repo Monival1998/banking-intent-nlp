@@ -1,0 +1,11 @@
+true,predicted,errors
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,5
+top_up_failed,top_up_reverted,4
+unable_to_verify_identity,why_verify_identity,4
+transfer_timing,balance_not_updated_after_bank_transfer,4
+why_verify_identity,unable_to_verify_identity,4
+pending_top_up,top_up_failed,3
+verify_my_identity,why_verify_identity,3
+fiat_currency_support,exchange_via_app,3
+pin_blocked,card_not_working,3
+top_up_reverted,top_up_failed,3

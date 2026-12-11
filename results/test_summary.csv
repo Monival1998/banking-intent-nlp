@@ -1,0 +1,7 @@
+,value
+test_accuracy,0.9133116883116883
+test_macro_f1,0.9135631772392364
+confidence_threshold,0.62
+share_auto_routed,0.8314935064935065
+accuracy_auto_routed,0.9765716516985552
+accuracy_sent_to_agent,0.6011560693641619
