@@ -1,0 +1,5 @@
+model,cv_accuracy,cv_macro_f1
+Linear SVM,0.900,0.898
+Logistic regression,0.898,0.897
+Naive Bayes,0.876,0.871
+Random forest,0.860,0.857
